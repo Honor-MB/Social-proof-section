@@ -1,0 +1,302 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--ff);
+}
+
+html
+{
+    font-size: 62.5%;
+}
+
+@media(max-width:1100px )
+{
+    html
+    {
+        font-size: 56%;
+    }
+
+}
+
+:root
+{
+    /* COLOR */
+
+    /* -----------Primary----------------------- */
+
+    --Very-Dark-Magenta: hsl(300, 43%, 22%);
+    --Soft-Pink: hsl(333, 80%, 67%);
+
+    /* -----------Neutral----------------------- */
+
+    --Dark-Grayish-Magenta: hsl(303, 10%, 53%);
+    --Light-Grayish-Magenta: hsl(300, 24%, 96%);
+    --White: hsl(0, 0%, 100%);
+
+    /* FONT FAMILY */
+      --ff: "League Spartan", sans-serif;
+}
+
+body
+{
+    font-size: 1.5rem;
+    font-weight: 400;
+    min-height: 100vh;
+    background-color: var(--White);
+    display: grid;
+    gap: 3rem;
+    place-content: center;
+}
+
+main
+{
+    display: grid;
+    gap: 4rem;
+
+}
+
+.container
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+}
+
+.hero__content
+{
+    width: 40rem;
+    display: grid;
+    gap: 2rem;
+}
+
+.hero__title
+{
+    font-size: 5rem;
+    color: var(--Very-Dark-Magenta);
+}
+
+.hero__description
+{
+    line-height: 1.5;
+    font-weight: 500;
+    color: var(--Dark-Grayish-Magenta);
+}
+
+.rate__container
+{
+    justify-self: end;
+    display: grid;
+    gap: 2rem;
+}
+
+.rate__rapper
+{
+    background-color: var(--Light-Grayish-Magenta);
+    padding: .5rem 3rem;
+    align-items: center;
+    border-radius: 1rem;
+    display: flex;
+    gap: 2rem;
+    width: 42rem;
+    color: var(--Very-Dark-Magenta);
+    font-weight: 700;
+}
+
+.rate-1
+{
+    margin-left: 4rem;
+}
+
+.rate-2
+{
+    margin-left: 8rem;
+}
+
+.rate-3
+{
+    margin-left: 12rem;
+}
+
+.card__container
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+}
+
+.card
+{
+    background-color: var(--Very-Dark-Magenta);
+    border-radius: 1rem;
+    padding: 3rem;
+    width: 34rem;
+    height: fit-content;
+    display: grid;
+    gap: 3rem;
+    color: var(--Light-Grayish-Magenta);
+}
+
+.card__head
+{
+    display: flex;
+    gap: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.card__image
+{
+    border-radius: 50%;
+    width: 4rem;
+}
+
+.card__head-content
+{
+    display: flex;
+    flex-direction: column;
+}
+
+.verified-card
+{
+    color: var(--Soft-Pink);
+}
+
+.card-1
+{
+    margin-top: 2rem;
+}
+
+.card-2
+{
+    margin-top: 4rem;
+}
+
+.card-3
+{
+    margin-top: 6rem;
+}
+
+.card__description
+{
+    line-height: 1.5;
+}
+
+@media(max-width: 1000px )
+{
+
+    body
+    {
+        margin: 8rem;
+        display: block;
+        font-size: 2rem;
+    }
+
+    main
+    {
+        width: 100%;
+    }
+
+    .container
+    {
+        grid-template-columns: 1fr;
+        margin: auto;
+        text-align: center;
+        gap: 5rem;
+        width: 100%;
+    }
+
+    .hero__content
+    {
+        width: 100%;
+    }
+
+    .hero__title
+    {
+        font-size: 10.5rem;
+        line-height: 1;
+    }
+
+    .rate__container
+    {
+        justify-self: center;
+        display: grid;
+        gap: 2rem;
+        width: 100%;
+        
+    }
+
+    .rate__rapper
+    {
+        margin-left: 0;
+        padding: 2rem;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .card__container
+    {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card
+    {
+        margin-top: 0;
+        width: 100%;
+    }
+}
+
+@media(max-width: 760px )
+{
+    .hero__title
+    {
+        font-size: 9rem;
+        line-height: 1;
+    }
+}
+
+@media(max-width: 670px )
+{
+    .hero__title
+    {
+        font-size: 6.7rem;
+    }
+}
+
+@media(max-width: 530px )
+{
+    body
+    {
+        margin: 4rem;
+    }
+
+    .hero__title
+    {
+        font-size: 7rem;
+    }
+}
+
+@media(max-width: 475px )
+{
+        body
+    {
+        margin: 2rem;
+    }
+
+    .hero__title
+    {
+        font-size: 5.5rem;
+    }
+}
+@media(max-width: 360px )
+{
+    .hero__title
+    {
+        font-size: 4.5rem;
+    }
+}
